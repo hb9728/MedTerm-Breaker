@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MedTerm Breaker</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="wrap">
+<h1>MedTerm Breaker</h1>
+
+<form id="form">
+<input id="term" type="text" placeholder="Enter a medical term (e.g., atherosclerosis)" autocomplete="off" />
+<button type="submit">Analyze</button>
+</form>
+
+<label class="toggle">
+<input type="checkbox" id="useLLM" />
+<span>Use local LLM fallback (Ollama)</span>
+</label>
+
+<div id="result" class="card hidden"></div>
+<div id="example" class="hint">
+Try: <button class="chip" data-q="atherosclerosis">atherosclerosis</button>
+<button class="chip" data-q="osteoporosis">osteoporosis</button>
+<button class="chip" data-q="postpartum">postpartum</button>
+<button class="chip" data-q="tachycardia">tachycardia</button>
+<button class="chip" data-q="prenatal">prenatal</button>
+<button class="chip" data-q="nuchal translucency">nuchal translucency</button>
+</div>
+
+<footer>
+<small>Offline rule‑based parser with optional local LLM fallback. v0.1.0</small>
+</footer>
+</div>
+
+<script src="etymology.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

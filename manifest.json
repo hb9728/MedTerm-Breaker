@@ -1,0 +1,15 @@
+{
+"manifest_version": 3,
+"name": "MedTerm Breaker",
+"version": "0.1.0",
+"description": "Type a medical term and get a concise meaning + Greek/Latin breakdown.",
+"action": {
+"default_popup": "popup.html",
+"default_title": "MedTerm Breaker"
+},
+"icons": {"128": "icon128.png"},
+"permissions": ["storage"],
+"host_permissions": [
+"http://localhost:11434/*"
+]
+}
